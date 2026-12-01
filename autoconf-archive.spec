@@ -1,5 +1,5 @@
 Name:		autoconf-archive
-Version:	2024.10.16
+Version:	2026.11.11
 Release:	1
 Summary:	The Autoconf Macro Archive
 Group:		Development/Other
